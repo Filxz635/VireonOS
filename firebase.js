@@ -4,19 +4,19 @@
 
 const firebaseConfig = {
 
-  apiKey: "TU_API_KEY",
+  apiKey: "AIzaSyAfXn2gpr3JehlsolDEVbeuS93lUM52qrs",
 
-  authDomain: "TU_AUTH_DOMAIN",
+  authDomain: "vireonos.firebaseapp.com",
 
-  databaseURL: "TU_DATABASE_URL",
+  databaseURL: "https://vireonos-default-rtdb.europe-west1.firebasedatabase.app",
 
-  projectId: "TU_PROJECT_ID",
+  projectId: "vireonos",
 
-  storageBucket: "TU_STORAGE_BUCKET",
+  storageBucket: "vireonos.firebasestorage.app",
 
-  messagingSenderId: "TU_SENDER_ID",
+  messagingSenderId: "143147337324",
 
-  appId: "TU_APP_ID"
+  appId: "1:143147337324:web:ba0ffbaf0817697c497a49"
 
 };
 
